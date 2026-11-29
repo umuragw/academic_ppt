@@ -1,0 +1,230 @@
+{
+  "name": "亮蓝白",
+  "source_pages": [
+    4,
+    5,
+    7,
+    10,
+    11,
+    12
+  ],
+  "frames": [
+    "top_band",
+    "side_band",
+    "pill_label",
+    "flat_band",
+    "plain"
+  ],
+  "default_frame": "top_band",
+  "flow_frame": "pill_label",
+  "arrows": [
+    "double_chevron",
+    "block",
+    "line",
+    "elbow",
+    "feedback"
+  ],
+  "default_arrow": "block",
+  "parallel_marker": "dot",
+  "labeled_marker": "circled",
+  "step_marker": "number",
+  "line_width": 1.6,
+  "fill_tint": 0.96,
+  "source_notes": "组件来源见native中的slide与path；直接复制原稿XML，保留组合、自定义轮廓、颜色、线条、阴影。只调整布局、文本与关系方向。",
+  "preview": "assets/previews/native-components-style-2.jpg",
+  "native": {
+    "frames": {
+      "top_band": {
+        "body": {
+          "slide": 7,
+          "path": [
+            10
+          ]
+        },
+        "title": {
+          "slide": 7,
+          "path": [
+            16
+          ]
+        },
+        "heading": {
+          "slide": 7,
+          "path": [
+            11
+          ]
+        },
+        "mode": "top"
+      },
+      "side_band": {
+        "body": {
+          "slide": 6,
+          "path": [
+            24
+          ]
+        },
+        "title": {
+          "slide": 10,
+          "path": [
+            22
+          ]
+        },
+        "heading": {
+          "slide": 10,
+          "path": [
+            29
+          ]
+        },
+        "mode": "side"
+      },
+      "pill_label": {
+        "body": {
+          "slide": 7,
+          "path": [
+            10
+          ]
+        },
+        "title": {
+          "slide": 5,
+          "path": [
+            29
+          ]
+        },
+        "heading": {
+          "slide": 5,
+          "path": [
+            28
+          ]
+        },
+        "mode": "capsule"
+      },
+      "flat_band": {
+        "body": {
+          "slide": 6,
+          "path": [
+            28
+          ]
+        },
+        "title": {
+          "slide": 7,
+          "path": [
+            16
+          ]
+        },
+        "heading": null,
+        "mode": "plain"
+      },
+      "plain": {
+        "body": null,
+        "title": {
+          "slide": 7,
+          "path": [
+            16
+          ]
+        },
+        "heading": null,
+        "mode": "plain"
+      }
+    },
+    "body_text": {
+      "slide": 6,
+      "path": [
+        31
+      ]
+    },
+    "title_text": {
+      "slide": 7,
+      "path": [
+        16
+      ]
+    },
+    "line": {
+      "slide": 11,
+      "path": [
+        56
+      ]
+    },
+    "arrows": {
+      "double_chevron": {
+        "slide": 6,
+        "path": [
+          65
+        ],
+        "rotate": -90
+      },
+      "block": {
+        "slide": 16,
+        "path": [
+          20
+        ]
+      }
+    },
+    "markers": {
+      "triangle": {
+        "slide": 4,
+        "path": [
+          38
+        ]
+      },
+      "circled": {
+        "slide": 11,
+        "path": [
+          33
+        ]
+      },
+      "number": {
+        "slide": 10,
+        "path": [
+          57
+        ]
+      }
+    },
+    "lead": {
+      "slide": 5,
+      "path": [
+        12
+      ]
+    },
+    "band": {
+      "slide": 7,
+      "path": [
+        11
+      ]
+    }
+  },
+  "copy_policy": "copy_original_objects_only",
+  "font_body": "思源黑体 CN Medium",
+  "font_title": "思源黑体 CN Bold",
+  "cover_metadata": {
+    "objects": [
+      {
+        "key": "presenter",
+        "source": {
+          "slide": 1,
+          "path": [
+            3
+          ]
+        },
+        "format": "汇报人：{presenter}",
+        "maximum": 28,
+        "minimum": 18,
+        "ink": "0066CC",
+        "center": false
+      },
+      {
+        "key": "report_time",
+        "source": {
+          "slide": 1,
+          "path": [
+            54
+          ]
+        },
+        "format": "汇报时间：{report_time}",
+        "maximum": 24,
+        "minimum": 18,
+        "ink": "000000",
+        "center": false
+      }
+    ],
+    "source_note": "汇报人复制本套第1页原生对象；原稿无独立时间栏，复制同页辅助文字框并替换为汇报时间，不保留示例单位或人名。"
+  }
+}

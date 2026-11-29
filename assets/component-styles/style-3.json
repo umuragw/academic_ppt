@@ -1,0 +1,224 @@
+{
+  "name": "深蓝白",
+  "source_pages": [
+    4,
+    6,
+    9,
+    11,
+    14,
+    18
+  ],
+  "frames": [
+    "tab_outline",
+    "top_band",
+    "flat_band",
+    "outline",
+    "plain"
+  ],
+  "default_frame": "tab_outline",
+  "flow_frame": "top_band",
+  "arrows": [
+    "block",
+    "line",
+    "elbow",
+    "feedback"
+  ],
+  "default_arrow": "block",
+  "parallel_marker": "dot",
+  "labeled_marker": "roman",
+  "step_marker": "circled",
+  "line_width": 1.9,
+  "fill_tint": 0.94,
+  "source_notes": "组件来源见native中的slide与path；直接复制原稿XML，保留组合、自定义轮廓、颜色、线条、阴影。只调整布局、文本与关系方向。",
+  "preview": "assets/previews/native-components-style-3.jpg",
+  "native": {
+    "frames": {
+      "tab_outline": {
+        "body": {
+          "slide": 18,
+          "path": [
+            13
+          ]
+        },
+        "title": {
+          "slide": 18,
+          "path": [
+            15
+          ]
+        },
+        "heading": {
+          "slide": 18,
+          "path": [
+            14
+          ]
+        },
+        "mode": "tab"
+      },
+      "top_band": {
+        "body": {
+          "slide": 9,
+          "path": [
+            14
+          ]
+        },
+        "title": {
+          "slide": 9,
+          "path": [
+            16
+          ]
+        },
+        "heading": {
+          "slide": 9,
+          "path": [
+            15
+          ]
+        },
+        "mode": "top"
+      },
+      "flat_band": {
+        "body": {
+          "slide": 11,
+          "path": [
+            13
+          ]
+        },
+        "title": {
+          "slide": 11,
+          "path": [
+            15
+          ]
+        },
+        "heading": null,
+        "mode": "plain"
+      },
+      "outline": {
+        "body": {
+          "slide": 18,
+          "path": [
+            13
+          ]
+        },
+        "title": {
+          "slide": 18,
+          "path": [
+            15
+          ]
+        },
+        "heading": null,
+        "mode": "plain"
+      },
+      "plain": {
+        "body": null,
+        "title": {
+          "slide": 18,
+          "path": [
+            15
+          ]
+        },
+        "heading": null,
+        "mode": "plain"
+      }
+    },
+    "body_text": {
+      "slide": 18,
+      "path": [
+        16
+      ]
+    },
+    "title_text": {
+      "slide": 18,
+      "path": [
+        15
+      ]
+    },
+    "line": {
+      "slide": 4,
+      "path": [
+        87
+      ]
+    },
+    "arrows": {
+      "block": {
+        "slide": 6,
+        "path": [
+          89
+        ]
+      }
+    },
+    "markers": {
+      "triangle": {
+        "slide": 14,
+        "path": [
+          34
+        ]
+      },
+      "roman": {
+        "slide": 18,
+        "path": [
+          16
+        ]
+      },
+      "circled": {
+        "slide": 6,
+        "path": [
+          92
+        ]
+      }
+    },
+    "lead": {
+      "slide": 6,
+      "path": [
+        12
+      ]
+    },
+    "band": {
+      "slide": 9,
+      "path": [
+        15
+      ]
+    }
+  },
+  "copy_policy": "copy_original_objects_only",
+  "font_body": "思源黑体 CN Medium",
+  "font_title": "思源黑体 CN Bold",
+  "cover_metadata": {
+    "objects": [
+      {
+        "key": "presenter",
+        "source": {
+          "slide": 1,
+          "path": [
+            13
+          ]
+        },
+        "format": "汇报人：{presenter}",
+        "maximum": 24,
+        "minimum": 18,
+        "ink": "FFFFFF",
+        "center": false
+      },
+      {
+        "key": "report_time",
+        "source": {
+          "slide": 1,
+          "path": [
+            39,
+            42
+          ]
+        },
+        "format": "汇报时间：{report_time}",
+        "maximum": 20,
+        "minimum": 18,
+        "ink": "FFFFFF",
+        "center": true,
+        "box": [
+          4.337,
+          5.65,
+          4.659,
+          0.55
+        ]
+      }
+    ],
+    "source_note": "汇报人复制本套第1页原生对象；原稿无独立时间栏，复制同页辅助文字框并替换为汇报时间，不保留示例单位或人名。"
+  }
+}

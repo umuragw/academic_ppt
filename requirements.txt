@@ -1,0 +1,8 @@
+PyMuPDF>=1.24,<2
+pypdf>=6,<7
+python-pptx>=1.0,<2
+lxml>=5,<7
+requests>=2.31,<3
+pywin32>=306; sys_platform == "win32"
+pypinyin>=0.55,<1; sys_platform == "win32"
+windows-capture>=1.5,<2; sys_platform == "win32"

@@ -1,0 +1,237 @@
+{
+  "default_style": 4,
+  "styles": [
+    {
+      "id": 1,
+      "text": "000000",
+      "muted": "000000",
+      "name": "深蓝科技",
+      "accent": "005DA2",
+      "emphasis": "C00000",
+      "body_background": "FFFFFF",
+      "canvas_inches": [
+        13.333333,
+        7.5
+      ],
+      "source_path": "E:\\桌面\\PPT模版\\1深蓝色系-国家自然科学项目申请答辩结题汇报PPT.pptx",
+      "source_sha256": "dc1ccb86d3a950de53c2db2a35565849bae2477d3526505832076c910f0361e4",
+      "reference_deck": "assets/reference-decks/style-1.pptx",
+      "native_shells": "assets/shells/style-1.pptx",
+      "preview": "assets/previews/style-1.jpg",
+      "shell_order": [
+        "cover",
+        "agenda",
+        "content"
+      ],
+      "source_slide_roles": {
+        "cover": [
+          1
+        ],
+        "agenda": [
+          2,
+          5,
+          13,
+          15
+        ],
+        "background": [
+          6,
+          9
+        ],
+        "method": [
+          7,
+          8,
+          10,
+          11
+        ],
+        "evidence": [
+          4,
+          12
+        ],
+        "plan": [
+          14
+        ],
+        "team": [
+          3,
+          16
+        ],
+        "thanks": [
+          17
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "text": "000000",
+      "muted": "000000",
+      "name": "亮蓝白",
+      "accent": "0066CC",
+      "emphasis": "C00000",
+      "body_background": "FFFFFF",
+      "canvas_inches": [
+        13.333333,
+        7.5
+      ],
+      "source_path": "E:\\桌面\\PPT模版\\2亮蓝白色系-国家自然科学项目申请答辩结题汇报PPT.pptx",
+      "source_sha256": "5b9f679d518a344fdcbb91ebd37092dedd3103168c5997f91484c4b7936981e0",
+      "reference_deck": "assets/reference-decks/style-2.pptx",
+      "native_shells": "assets/shells/style-2.pptx",
+      "preview": "assets/previews/style-2.jpg",
+      "shell_order": [
+        "cover",
+        "agenda",
+        "content"
+      ],
+      "source_slide_roles": {
+        "cover": [
+          1
+        ],
+        "agenda": [
+          2,
+          8,
+          15
+        ],
+        "background": [
+          3,
+          4,
+          5
+        ],
+        "method": [
+          6,
+          7,
+          9,
+          11,
+          12,
+          13
+        ],
+        "table": [
+          10
+        ],
+        "evidence": [
+          14,
+          16
+        ],
+        "thanks": [
+          17
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "text": "000000",
+      "muted": "000000",
+      "name": "深蓝白",
+      "accent": "0046A4",
+      "emphasis": "C00000",
+      "body_background": "FFFFFF",
+      "canvas_inches": [
+        13.333333,
+        7.5
+      ],
+      "source_path": "E:\\桌面\\PPT模版\\3深蓝白色系-国家自然科学项目申请答辩结题汇报PPT.pptx",
+      "source_sha256": "4a385116f610368158911f54588dfc3e7c44f2eb3a79caac9b32f1239cd1112a",
+      "reference_deck": "assets/reference-decks/style-3.pptx",
+      "native_shells": "assets/shells/style-3.pptx",
+      "preview": "assets/previews/style-3.jpg",
+      "shell_order": [
+        "cover",
+        "agenda",
+        "content"
+      ],
+      "source_slide_roles": {
+        "cover": [
+          1
+        ],
+        "agenda": [
+          2,
+          5,
+          8,
+          13,
+          15,
+          17
+        ],
+        "background": [
+          3,
+          4
+        ],
+        "method": [
+          6,
+          7
+        ],
+        "team": [
+          9,
+          10
+        ],
+        "evidence": [
+          11,
+          12,
+          14
+        ],
+        "table": [
+          16
+        ],
+        "risk": [
+          18
+        ],
+        "thanks": [
+          19
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "text": "000000",
+      "muted": "000000",
+      "name": "白蓝学术",
+      "accent": "0C56AE",
+      "emphasis": "C00000",
+      "body_background": "FFFFFF",
+      "canvas_inches": [
+        13.333333,
+        7.5
+      ],
+      "source_path": "E:\\桌面\\PPT模版\\4白蓝色系-国家自然科学项目申请答辩结题汇报PPT.pptx",
+      "source_sha256": "11ea0401903ddfb9df94e5e2f9955a7f554c81d96a41d280914ac60bfb14fa5e",
+      "reference_deck": "assets/reference-decks/style-4.pptx",
+      "native_shells": "assets/shells/style-4.pptx",
+      "preview": "assets/previews/style-4.jpg",
+      "shell_order": [
+        "cover",
+        "agenda",
+        "content"
+      ],
+      "source_slide_roles": {
+        "cover": [
+          1
+        ],
+        "agenda": [
+          2,
+          5,
+          12,
+          15
+        ],
+        "background": [
+          6,
+          7,
+          8
+        ],
+        "method": [
+          9,
+          10,
+          14
+        ],
+        "evidence": [
+          11,
+          13
+        ],
+        "team": [
+          3,
+          4,
+          16
+        ],
+        "thanks": [
+          17
+        ]
+      }
+    }
+  ]
+}

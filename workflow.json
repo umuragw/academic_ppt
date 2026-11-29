@@ -1,0 +1,58 @@
+{
+  "entry": "plan",
+  "exit": "output",
+  "max_steps": 6,
+  "nodes": {
+    "plan": {
+      "decision_schema": {}
+    },
+    "generate_local": {
+      "decision_schema": {}
+    },
+    "verify": {
+      "decision_schema": {}
+    },
+    "failure": {
+      "decision_schema": {}
+    },
+    "output": {
+      "decision_schema": {}
+    }
+  },
+  "edges": [
+    {
+      "from": "plan",
+      "to": "generate_local",
+      "when": {
+        "always": true
+      }
+    },
+    {
+      "from": "generate_local",
+      "to": "verify",
+      "when": {
+        "always": true
+      }
+    },
+    {
+      "from": "verify",
+      "to": "output",
+      "when": {
+        "always": true
+      }
+    },
+    {
+      "from": "failure",
+      "to": "output",
+      "when": {
+        "always": true
+      }
+    }
+  ],
+  "error_targets": {
+    "plan": "failure",
+    "generate_local": "failure",
+    "verify": "failure",
+    "output": "failure"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "academic_ppt 学术答辩"
+  short_description: "四套蓝白科研汇报风格，本地制作可编辑答辩PPT，保留图表、数据来源和讲稿"
+  default_prompt: "使用 $academic_ppt 根据我的论文和资料制作学术答辩PPT，采用适合内容的内置风格。"
