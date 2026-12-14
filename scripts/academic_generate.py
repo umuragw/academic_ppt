@@ -329,8 +329,9 @@ def build(spec, destination, base=None):
     if design.get('aspect_ratio','16:9')!='16:9':raise ValueError('These native templates are 16:9; do not stretch them')
     if design.get('page_count',len(pages))!=len(pages):raise ValueError('Declared page count does not match pages')
     if spec.get('template'):raise ValueError('Use a custom local authoring script for another native template')
-    style=int(spec.get('style',4))
-    profile=next((s for s in library()['styles'] if s['id']==style),None)
+    catalog=library()
+    style=int(spec.get('style',catalog['default_style']))
+    profile=next((s for s in catalog['styles'] if s['id']==style),None)
     if not profile:raise ValueError('style must be 1, 2, 3, or 4')
     theme={'font':BODY_FONT,'font_body':BODY_FONT,'font_title':TITLE_FONT,'text':profile['text'],'muted':profile['muted'],'accent':profile['accent'],'emphasis':profile['emphasis'],'background':'FFFFFF','style':style}
     theme.update(spec.get('theme',{}))

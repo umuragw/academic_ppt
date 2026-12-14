@@ -6,7 +6,7 @@
 & 'C:\Users\ASUS\.codex\skills\academic_ppt\.venv\Scripts\python.exe' -X utf8 'C:\Users\ASUS\.codex\skills\academic_ppt\scripts\academic_generate.py' '<outline.json绝对路径>' '<新文件.pptx绝对路径>'
 ```
 
-`style`为1—4，默认4。生成器从原生模板空白框架复制页面；不访问网络、不读取凭据、不扣页额度。已存在的输出文件会被拒绝覆盖。
+`style`为1—4，默认1（深蓝科技）。生成器从原生模板空白框架复制页面；不访问网络、不读取凭据、不扣页额度。已存在的输出文件会被拒绝覆盖。
 
 ## 输入示例
 

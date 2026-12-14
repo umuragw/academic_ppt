@@ -17,6 +17,15 @@ class AcademicTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.root=Path(self.tmp.name)
 
+    def test_default_style_and_explicit_override(self):
+        for requested, expected in [(None, 1), (4, 4)]:
+            spec = {'pages': [{'kind': 'cover', 'title': 'Test'}]}
+            if requested is not None:
+                spec['style'] = requested
+            result = build(spec, self.root / f'cover-{expected}.pptx')
+            self.assertEqual(result['style'], expected)
+            self.assertEqual(len(Presentation(result['path']).slides), 1)
+
     def test_four_styles_offline_editable_and_clean(self):
         for style in range(1,5):
             spec={'style':style,'pages':[
